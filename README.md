@@ -12,7 +12,6 @@ Absolutely mandatory: [Union](https://www.sefaris.eu/union/plugins). There are m
 - [Load-Free Recorder](https://www.nexusmods.com/gothic2/mods/90) (only when recording)
 - [NoLoadingScreen](https://github.com/the-overdriven/g2-nb-install-guide/blob/main/plugins/NoLoadingScreen.vdf) - replaces the splash screen with an invisible image leaving only the progress bar
 - [Sounds_HushedOrc_GameStart](https://github.com/the-overdriven/g2-nb-install-guide/blob/main/plugins/Sounds_HushedOrc_GameStart.mod) - plays a dying orc sound when the game is loaded instead of the overly loud menu music  
-- [FONT_High_Resolution_3_0_1_Latin](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/FONT_High_Resolution_3_0_1_Latin.vdf) (polish only)  
 
 ## other mods
 - [GRawInput](https://github.com/SaiyansKing/GRawInput/releases) - fixes mouse sensitivity for camera rotation
@@ -47,7 +46,8 @@ Absolutely mandatory: [Union](https://www.sefaris.eu/union/plugins). There are m
 ### visuals
 - [D3D11 Renderer](https://github.com/SaiyansKing/GD3D11) - DirectX 11 renderer (original game uses DX7)
 - [Vurt's Clouds for GD3D11](https://www.nexusmods.com/gothic2/mods/95) - to use all skies download all variants and unpack them all to `system\GD3D11\textures\SkyDay_x.dds` (rename them). Then copy the script [SkyDayRandom.bat](https://github.com/the-overdriven/G2-essential-mods/blob/main/scripts/SkyDayRandom.bat) to the same folder. Finally, run the game by running the script [runGothic.bat](https://github.com/the-overdriven/G2-essential-mods/blob/main/scripts/runGothic.bat) (can be in any folder). Adapt the paths, if needed. This will make GD3D11 use a random sky file every time you run the game (currently it can use only one SkyDay.dds at a time)
-- [G3 plants](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/GoldenRemasterPlants.vdf) - plants from Gothic 3 (more visible than in vanilla), to be uploaded
+- [G3 plants](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/GoldenRemasterPlants.vdf) - plants from Gothic 3 (more visible than in vanilla), to be uploaded  
+- [FONT_High_Resolution_3_0_1_Latin](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/FONT_High_Resolution_3_0_1_Latin.vdf) (polish only)  
 
 ### visuals (UI)
 - [Hedin_Union_Adv_Inventory_INV_NEW_SLOT-C](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/Hedin_Union_Adv_Inventory_INV_NEW_SLOT-C.vdf) - inventory slot overwrite for Hedin_Union_Adv_Inventory from
