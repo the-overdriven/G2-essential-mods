@@ -11,7 +11,8 @@ Absolutely mandatory: [Union](https://www.sefaris.eu/union/plugins). There are m
 - [Immersive Dialog Camera](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/ImmersiveDialogCamera.vdf) - replaces cinematic camera with a third-person view camera
 - [Load-Free Recorder](https://www.nexusmods.com/gothic2/mods/90) (only when recording)
 - [NoLoadingScreen](https://github.com/the-overdriven/g2-nb-install-guide/blob/main/plugins/NoLoadingScreen.vdf) - replaces the splash screen with an invisible image leaving only the progress bar
-- [Sounds_HushedOrc_GameStart](https://github.com/the-overdriven/g2-nb-install-guide/blob/main/plugins/Sounds_HushedOrc_GameStart.mod) - plays a dying orc sound when the game is loaded instead of the overly loud menu music
+- [Sounds_HushedOrc_GameStart](https://github.com/the-overdriven/g2-nb-install-guide/blob/main/plugins/Sounds_HushedOrc_GameStart.mod) - plays a dying orc sound when the game is loaded instead of the overly loud menu music  
+- [FONT_High_Resolution_3_0_1_Latin](https://github.com/the-overdriven/G2-essential-mods/blob/main/vdf/FONT_High_Resolution_3_0_1_Latin.vdf) (polish only)  
 
 ## other mods
 - [GRawInput](https://github.com/SaiyansKing/GRawInput/releases) - fixes mouse sensitivity for camera rotation
